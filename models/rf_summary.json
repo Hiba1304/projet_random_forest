@@ -1,0 +1,13 @@
+{
+  "hyperparametres": {
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_samples": null,
+    "max_features": 0.5,
+    "max_depth": 12
+  },
+  "n_estimators": 500,
+  "random_state": 0,
+  "rmse_log_validation": 0.14468196299045333,
+  "rmse_log_oob_train_complet": 0.13411175850788407
+}
